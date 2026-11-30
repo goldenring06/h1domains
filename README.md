@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Sun Nov 29 22:04:44 UTC 2026)
+## Domains with Bounties (Last Updated Mon Nov 30 03:55:25 UTC 2026)
 ```
 
 ```
