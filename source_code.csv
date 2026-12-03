@@ -5,30 +5,31 @@ nebius_ai_vdp,https://github.com/nebius/js-sdk ,False
 nebius_ai_vdp,https://github.com/nebius/gosdk ,False
 nebius_ai_vdp,https://github.com/nebius/nebius-observability-agent-updater ,False
 nebius_ai_vdp,https://github.com/nebius/terraform-provider-nebius ,False
-vercel,https://github.com/vercel/ms,True
-vercel,https://github.com/vercel/async-sema,True
 vercel,https://github.com/vercel-labs/agent-skills,True
-vercel,https://github.com/vercel/swr,True
-vercel,https://github.com/vercel/vercel,True
+vercel,https://github.com/vercel/async-sema,True
+vercel,https://github.com/vercel/ms,True
+vercel,https://github.com/vercel/turborepo,True
 vercel,https://github.com/vercel,True
+vercel,https://github.com/vercel/swr,True
+vercel,https://github.com/nuxt/nuxt,True
+vercel,https://github.com/vercel/eve,True
 vercel,https://github.com/vercel/flags,True
-vercel,https://github.com/vercel-labs/skills,True
-vercel,https://github.com/vercel/ai,True
-vercel,https://github.com/vercel/workflow,True
+vercel,https://github.com/vercel/vercel,True
+vercel,https://github.com/vercel/next.js,True
 vercel,https://github.com/vercel/chat,True
 vercel,https://github.com/sveltejs/svelte,True
-vercel,https://github.com/vercel/turborepo,True
-vercel,https://github.com/vercel/next.js,True
-vercel,https://github.com/nuxt/nuxt,True
-vercel,https://github.com/sveltejs/kit,True
-vercel,https://github.com/vercel/eve,True
+vercel,https://github.com/vercel/ai,True
+vercel,https://github.com/vercel/workflow,True
 vercel,https://github.com/better-auth/better-auth,True
 vercel,https://github.com/nitrojs/nitro,True
-arc-bbp,https://github.com/circlefin/malachite,True
+vercel,https://github.com/sveltejs/kit,True
+vercel,https://github.com/vercel-labs/skills,True
 arc-bbp,https://github.com/circlefin/arc-node,True
+arc-bbp,https://github.com/circlefin/malachite,True
 arc-bbp,https://github.com/circlefin/arc-remote-signer,True
 epicgames-vdp,https://github.com/EpicGames/UnrealEngine_v5.2,False
 anthropic,https://github.com/anthropics,True
+twilio,https://github.com/stytchauth/stytch-management-python,True
 twilio,https://github.com/stytchauth/stytch-ios-dfp,True
 twilio,https://github.com/segmentio,True
 twilio,https://github.com/sendgrid,True
@@ -40,7 +41,6 @@ twilio,https://github.com/stytchauth/stytch-go,True
 twilio,https://github.com/stytchauth/stytch-ios,True
 twilio,https://github.com/stytchauth/stytch-java,True
 twilio,https://github.com/stytchauth/stytch-management-go,True
-twilio,https://github.com/stytchauth/stytch-management-python,True
 twilio,https://github.com/stytchauth/stytch-mobile,True
 twilio,https://github.com/stytchauth/stytch-node,True
 twilio,https://github.com/stytchauth/stytch-php,True
@@ -52,8 +52,8 @@ twilio,https://github.com/twilio,True
 twilio,https://github.com/twilio-labs,True
 dailypay_vdp,https://github.com/dailypay/*,False
 northerntechhq,https://github.com/	 https://github.com/cfengine/core,True
-northerntechhq,https://github.com/mendersoftware/mender-server,True
 northerntechhq,https://github.com/mendersoftware/mender,True
+northerntechhq,https://github.com/mendersoftware/mender-server,True
 privy-bbp,https://www.npmjs.com/package/@privy-io/react-auth,True
 tomtom,https://github.com/tomtom-international/*,False
 aws_vdp,https://github.com/aws/amazon-ecs-agent,False
