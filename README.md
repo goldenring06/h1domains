@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Fri Dec  4 21:25:17 UTC 2026)
+## Domains with Bounties (Last Updated Sat Dec  5 03:19:32 UTC 2026)
 ```
 *.amazon.com
 my.account.sony.com
