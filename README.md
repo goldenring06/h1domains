@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Sun Dec  6 02:58:23 UTC 2026)
+## Domains with Bounties (Last Updated Sun Dec  6 11:29:04 UTC 2026)
 ```
 data-test.nba.com
 *.triplinkintl.com
