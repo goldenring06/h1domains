@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Sun Dec  6 19:53:33 UTC 2026)
+## Domains with Bounties (Last Updated Mon Dec  7 01:45:10 UTC 2026)
 ```
 autocomplete.booking.com
 api.excalls.mobi
