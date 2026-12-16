@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Tue Dec 15 08:18:38 UTC 2026)
+## Domains with Bounties (Last Updated Wed Dec 16 04:05:38 UTC 2026)
 ```
 *.booking.com
 gvt-cf.euce1.indriverapp.com
