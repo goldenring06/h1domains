@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Fri Dec 18 18:42:09 UTC 2026)
+## Domains with Bounties (Last Updated Fri Dec 18 22:38:28 UTC 2026)
 ```
 arsentomsky.indrive.com
 sockets.geneva-staging.com
