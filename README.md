@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Mon Dec 21 16:43:38 UTC 2026)
+## Domains with Bounties (Last Updated Mon Dec 21 23:28:16 UTC 2026)
 ```
 teamdirectory.nba.com
 distribution-xml.booking.com
