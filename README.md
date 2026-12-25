@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Fri Dec 25 02:11:38 UTC 2026)
+## Domains with Bounties (Last Updated Fri Dec 25 09:53:12 UTC 2026)
 ```
 admin.booking.com
 vhx.tv
