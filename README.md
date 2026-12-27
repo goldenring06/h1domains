@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Sat Dec 26 23:23:22 UTC 2026)
+## Domains with Bounties (Last Updated Sun Dec 27 04:05:52 UTC 2026)
 ```
 siouxfalls.gleague.nba.com
 id.stg.inspectorio.com
