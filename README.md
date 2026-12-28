@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Sun Dec 27 21:52:59 UTC 2026)
+## Domains with Bounties (Last Updated Mon Dec 28 01:58:01 UTC 2026)
 ```
 api.razorpay.com
 *.citrixworkspacesapi.net
